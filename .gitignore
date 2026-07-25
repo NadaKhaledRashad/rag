@@ -1,0 +1,6 @@
+.env
+data/interim/
+data/embeddings/
+data/chroma_db/
+__pycache__/
+*.pyc

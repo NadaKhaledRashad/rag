@@ -1,0 +1,7 @@
+pandas
+numpy
+nltk
+sentence-transformers
+chromadb
+streamlit
+requests
