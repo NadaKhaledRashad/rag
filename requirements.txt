@@ -1,7 +1,11 @@
 pandas
 numpy
 nltk
+torch
+torchvision
+transformers
 sentence-transformers
 chromadb
 streamlit
 requests
+gdown
